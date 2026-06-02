@@ -1,0 +1,51 @@
+{
+  "salt": "afcamBk+GsSiGJzOxVcWNiJei0Ady+8+FDdDz2AiGnA=",
+  "length": 128,
+  "iterations": 10,
+  "memory_cost": 1048576,
+  "lanes": 4,
+  "domains": {
+    "alwaysdata": {
+      "salt": "wwAwG4zGpKQQwRxdPo6r+Q==",
+      "length": 48,
+      "iterations": 10,
+      "memory_cost": 1048576,
+      "lanes": 4
+    },
+    "alwaysdata-user": {
+      "salt": "onK8IDidMs8aKIb0ugnjMA==",
+      "length": 48,
+      "iterations": 10,
+      "memory_cost": 1048576,
+      "lanes": 4
+    },
+    "Google-account-EM": {
+      "salt": "YaTuBmfUYX96zgalipqyVg==",
+      "length": 48,
+      "iterations": 10,
+      "memory_cost": 1048576,
+      "lanes": 4
+    },
+    "Google-account-ME": {
+      "salt": "LEsYS2ZYUh/H5i+1PKzlKA==",
+      "length": 48,
+      "iterations": 10,
+      "memory_cost": 1048576,
+      "lanes": 4
+    },
+    "Discord": {
+      "salt": "zpxwh8njqu00bBwiMfF9mA==",
+      "length": 48,
+      "iterations": 10,
+      "memory_cost": 1048576,
+      "lanes": 4
+    },
+    "Steam": {
+      "salt": "wihmM3Pb0sKQQ5lhsei6AQ==",
+      "length": 48,
+      "iterations": 10,
+      "memory_cost": 1048576,
+      "lanes": 4
+    }
+  }
+}
